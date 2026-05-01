@@ -27,7 +27,7 @@ st.set_page_config(
     page_icon="📊",
     layout="wide"
 )
-st.title("📊 Customer Retention & Revenue Intelligence System")
+st.title("📊 HelloCustomer — Customer Retention Intelligence")
 st.markdown("**Dataset:** Olist Brazilian E-Commerce | **Records:** 96,478 delivered orders")
 st.markdown("---")
 st.header("🟢 Section 1: Business Overview")
