@@ -1,10 +1,12 @@
-# 📊 Customer Retention & Revenue Intelligence System
+# HelloCustomer — Customer Retention & Revenue Intelligence
+
+**Developer:** Kartikey Thakur  
+**GitHub:** [Kartikey1069](https://github.com/Kartikey1069)\n
 
 🚨 **97% of customers never return after their first purchase — making retention the biggest revenue bottleneck.**
 
 This project analyzes customer behavior across 96K+ transactions to identify why customers churn, where revenue is concentrated, and how businesses can improve retention and growth.
 
-🌐 **Live Demo:** [customer-retention-intelligence.streamlit.app](https://customer-retention-intelligence.streamlit.app)
 
 ![Dashboard Preview](preview.png)
 
@@ -110,7 +112,7 @@ If implemented, these strategies can:
 
 ```bash
 # Clone the repo
-git clone https://github.com/ChiragSharma2026/customer-retention-intelligence
+git clone https://github.com/Kartikey1069/HelloCustomer
 
 # Install dependencies
 pip install -r requirements.txt
