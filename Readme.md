@@ -1,8 +1,8 @@
 # HelloCustomer — Customer Retention & Revenue Intelligence
 
 **Developer:** Kartikey Thakur  
-**GitHub:** [Kartikey1069](https://github.com/Kartikey1069)\n
-
+**GitHub:** [Kartikey1069](https://github.com/Kartikey1069)
+**Live Demo:**[Demo](https://hellocustomer-czdabfdxcclbjfphzefxct.streamlit.app/)
 🚨 **97% of customers never return after their first purchase — making retention the biggest revenue bottleneck.**
 
 This project analyzes customer behavior across 96K+ transactions to identify why customers churn, where revenue is concentrated, and how businesses can improve retention and growth.
